@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Checkout</title>
+  <link rel="stylesheet" href="/styles/styles-pay.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <div class="checkout-grid">
+
+      <!-- COLUNAS ESQUERDA -->
+<section class="card" id="pagamento">
+  <h3>Formas de pagamento</h3>
+
+  <label class="payment-option">
+    <input type="radio" name="payment" value="pix">
+    <span>Pix</span>
+  </label>
+
+  <label class="payment-option">
+    <input type="radio" class="Cartao" name="payment" value="cartao">
+    <span>Cartão</span>
+  </label>
+</section>
+<section class="card">
+  <h2>Resumo do pedido</h2>
+  <ul id="lista-produtos"></ul>
+  <p><strong>Total: R$ <span id="total-pedido"></span></strong></p>
+  <button class="pay-button">Pagar</button>
+</section>
+
+
+      <!-- COLUNA DIREITA -->
+      <div class="right">
+  
+          <section class="card">
+  <h2>Informações pessoais</h2>
+  <input type="text" placeholder="Nome completo">
+  <input type="email" placeholder="E-mail">
+</section>
+
+      </div>
+    </div>
+  </main>
+
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <h2 id="modal-title"></h2>
+   <p id="modal-text"></p>
+   <div id="qrcode"></div>  
+    <button onclick="fecharModal()">Fechar</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+<script src="/js/script-pay.js" defer></script>
+<script src="/js/script-pay.js" defer></script>
+</body>
+</html>

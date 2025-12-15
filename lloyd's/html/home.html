@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Helm</title>
+    <link rel="stylesheet" href="/styles/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+ <!-- Favicon -->
+<body>
+    <header>
+      <div class="logo">
+    <img src="/Logo/Red Helm.png" alt="Red Helm Logo" class="logo-img">
+    <h1>Red Helm</h1>
+</div>
+        <nav>
+            <ul>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#pagamento">Pagamento</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon" onclick="toggleCart()">🛒Carrinho</div>
+    </header>
+
+    <section id="produtos" class="section">
+        <h2>Produtos</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="/Produtos/ruby.png" alt="Ruby Chest + Ruby Crystal">
+                <h3>Ruby Chest + Ruby Crystal</h3>
+                <p>R$ 0,80</p>
+                <button onclick="addToCart('Ruby Chest + Ruby Crystal', 0.80)">Adicionar</button>
+            </div>
+            <div class="product-card">
+                <img src="/Produtos/autumn.png" alt="Autumn Foliage (conjunto)">
+                <h3>Autumn Foliage (conjunto)</h3>
+                <p>R$ 0,80</p>
+                <button onclick="addToCart('Autumn Foliage (conjunto)', 0.80)">Adicionar</button>
+            </div>
+            <div class="product-card">
+                <img src="/Produtos/moonlit.png" alt="Moonlit Butterflies (conjunto)">
+                <h3>Moonlit Butterflies (conjunto)</h3>
+                <p>R$ 0,80</p>
+                <button onclick="addToCart('Moonlit Butterflies (conjunto)', 0.80)">Adicionar</button>
+            </div>
+            <div class="product-card">
+                <img src="/Produtos/zombie.png" alt="Zombie Brain Jar (conjunto)">
+                <h3>Zombie Brain Jar (conjunto)</h3>
+                <p>R$ 0,80</p>
+                <button onclick="addToCart('Zombie Brain Jar (conjunto)', 0.80)">Adicionar</button>
+            </div>
+            <div class="product-card">
+                <img src="/Produtos/crescent moon.png" alt="Crescent Moon (conjunto)">
+                <h3>Crescent Moon (conjunto)</h3>
+                <p>R$ 0,50</p>
+                <button onclick="addToCart('Crescent Moon (conjunto)', 0.50)">Adicionar</button>
+            </div>
+             <div class="product-card">
+                <img src="/Produtos/spooky potion.png" alt="Spooky Potion (conjunto)">
+                <h3>Spooky Potion (conjunto)</h3>
+                <p>R$ 0,50</p>
+                <button onclick="addToCart('Spooky Potion (conjunto)', 0.50)">Adicionar</button>
+            </div>
+             <div class="product-card">
+                <img src="/Produtos/peppermint bark.png" alt="Peppermint Bark (conjunto)">
+                <h3>Peppermint Bark (conjunto)</h3>
+                <p>R$ 0,50</p>
+                <button onclick="addToCart('Peppermint Bark (conjunto)', 0.50)">Adicionar</button>
+            </div>
+             <div class="product-card">
+                <img src="/Produtos/hot cocoa.png" alt="Hot Cocoa (conjunto)">
+                <h3>Hot Cocoa (conjunto)</h3>
+                <p>R$ 0,50</p>
+                <button onclick="addToCart('Hot Cocoa (conjunto)', 0.50)">Adicionar</button>
+            </div>
+            <div class="product-card">
+                <img src="/Produtos/christmas cracker.png" alt="Christmas Cracker (conjunto)">
+                <h3>Christmas Cracker (conjunto)</h3>
+                <p>R$ 0,50</p>
+                <button onclick="addToCart('Christmas Cracker (conjunto)', 0.50)">Adicionar</button>
+            </div>
+            <div class="product-card">
+                <img src="/Produtos/black cat.png" alt="Black Cat (conjunto)">
+                <h3>Black Cat (conjunto)</h3>
+                <p>R$ 0,50</p>
+                <button onclick="addToCart('Black Cat (conjunto)', 0.50)">Adicionar</button>
+            </div>
+            <div class="product-card">
+                <img src="/Produtos/magic mushroom.png" alt="Magic Mushroom (conjunto)">
+                <h3>Magic Mushroom (conjunto)</h3>
+                <p>R$ 0,50</p>
+                <button onclick="addToCart('Magic Mushroom (conjunto)', 0.50)">Adicionar</button>
+            </div>
+            <div class="product-card">
+                <img src="/Produtos/spring plaid.png" alt="Spring Plaid (conjunto)">
+                <h3>Spring Plaid (conjunto)</h3>
+                <p>R$ 0,50</p>
+                <button onclick="addToCart('Spring Plaid (conjunto)', 0.50)">Adicionar</button>
+            </div>
+            <div class="product-card">
+                <img src="/Produtos/candy egg.png" alt="Candy Egg (conjunto)">
+                <h3>Candy Egg (conjunto)</h3>
+                <p>R$ 0,50</p>
+                <button onclick="addToCart('Candy Eggs (conjunto)', 0.50)">Adicionar</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="pagamento" class="section">
+        <h2>Pagamento</h2>
+        <p>💳 Aceitamos PIX e WhatsApp para finalizar seus pedidos!</p>
+    </section>
+
+    <section id="contato" class="section">
+        <h2>Contato</h2>
+        <p>📱 Fale conosco pelo WhatsApp!</p>
+    </section>
+
+<div id="cart" class="cart">
+    <h3>Carrinho</h3>
+    <ul id="cart-items"></ul>
+    <p id="cart-total"></p>
+
+    <!-- Container separado para os botões -->
+    <div class="cart-buttons">
+        <button onclick="location.href='pay.html#pagamento'">
+  Finalizar Pedido</button>
+        <button onclick="toggleCart()">Fechar</button>
+    </div>
+</div>
+
+    <footer>
+        <p>© 2025 Red Helm</p>
+    </footer>
+
+    <script src="/js/home.js"></script>
+</body>
+</html>
